@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF0F5"
+    tools:context=".MainActivity">
+
+    <!-- TextureView for camera preview -->
+    <TextureView
+        android:id="@+id/textureView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- ImageView for displaying detections -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Title Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFB6C1"
+        android:padding="16dp"
+        android:orientation="horizontal"
+        android:elevation="8dp">
+
+        <!-- Changed to: 12sp, light white, not bold -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recognition App"
+            android:textSize="20sp"
+            android:textColor="#FFFAFA"
+            android:textStyle="normal"
+            android:fontFamily="sans-serif" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="20dp"
+            android:background="#FFFFFF"
+            android:layout_marginHorizontal="12dp" />
+
+        <!-- Already has: 12sp, light white, normal (just changed size to match) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="by Cris Ved"
+            android:textSize="20sp"
+            android:textColor="#FFFAFA"
+            android:fontFamily="sans-serif" />
+    </LinearLayout>
+
+    <!-- Capture Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/captureButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="40dp"
+        android:src="@android:drawable/ic_menu_camera"
+        app:backgroundTint="#FF69B4"
+        app:tint="#FFFFFF"
+        app:elevation="12dp"
+        app:rippleColor="#FF1493" />
+
+</RelativeLayout>

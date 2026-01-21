@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Realtime_object" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Hide the default ActionBar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+        <!-- Optional: Set status bar color to match your pink theme -->
+        <item name="android:statusBarColor">#FFB6C1</item>  <!-- Light Pink -->
+        <item name="android:navigationBarColor">#FFB6C1</item>  <!-- Light Pink -->
+    </style>
+</resources>
